@@ -22,6 +22,11 @@
 - Interface limpa e intuitiva
 
 ---
+## 📸 Preview do Site
+<img width="1877" height="899" alt="housetimg" src="https://github.com/user-attachments/assets/edfa7b9b-5f4c-43aa-bd7e-411db4e67ac2" />
+<img width="1874" height="902" alt="image" src="https://github.com/user-attachments/assets/b3d1077f-56ca-40e0-87f4-28f97fa4a6e4" />
+
+
 ## 🛣️ Roadmap
 
 ### ✅ Já Implementado
